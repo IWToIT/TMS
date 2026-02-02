@@ -1,0 +1,178 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f5f5;
+  min-height: 100vh;
+}
+
+#root {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.container {
+  background: rgb(182, 174, 174);
+  border: 2px black solid;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.Btn {
+  background-color: #4ecdc4;
+  border: 2px black solid;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 24px;
+  text-align: center;
+}
+
+.search {
+  min-width: 400px;
+  padding: 10px 20px;
+  border: 2px black solid;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.search:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 30px;
+  border-radius: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.text {
+  font-size: 18px;
+}
+
+.todo-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px 15px;
+}
+
+.todo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  border: 2px solid black;
+  border-radius: 8px;
+}
+
+.todo:first-child {
+  background-color: #747272;
+}
+
+.todo input[type="text"] {
+  min-width: 400px;
+  padding: 8px 12px;
+  border: 2px black solid;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.todo-container {
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  gap: 25px;
+}
+
+.todo .close.Btn {
+  color: rgb(80, 78, 78);
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 12px;
+}
+
+.todo .close.Btn:hover {
+  background-color: #ff5252;
+}
+
+.todo .date {
+  font-size: 16px;
+  font-weight: 600;
+  color: #666;
+  min-width: 100px;
+  text-align: center;
+  background-color: #f8f9fa;
+  padding: 5px 10px;
+  border-radius: 4px;
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+  }
+
+  .header .Btn,
+  .header .search {
+    width: 100%;
+    max-width: none;
+  }
+
+  .options {
+    grid-template-columns: 1fr;
+  }
+
+  .options .search {
+    grid-column: span 1;
+  }
+
+  .todo {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .todo-list {
+    margin-left: 0;
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 480px) {
+  #root {
+    padding: 10px;
+  }
+
+  .container {
+    padding: 15px;
+  }
+
+  .Btn {
+    padding: 8px 15px;
+    min-width: 100px;
+  }
+}
