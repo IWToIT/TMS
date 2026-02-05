@@ -1,0 +1,15 @@
+#wrapper {
+  width: 250px;
+  height: 250px;
+  border: 3px black solid;
+}
+
+#wrapper-inside {
+  width: 100px;
+  height: 100px;
+  border: 3px red solid;
+}
+
+#content {
+  background-color: aqua;
+}
