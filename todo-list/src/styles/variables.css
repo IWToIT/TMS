@@ -1,0 +1,18 @@
+:root {
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-grey: #eff2fb;
+  --color-yellow: #17E7CF;
+
+  --color-grey-1: #d5d5d5;
+  --color-grey-2: #333333;
+  --color-grey-3: #272727;
+  --color-grey-4: #bab7b7;
+
+  --border: 1px solid var(--color-black);
+  --border-radius: 8px;
+
+  --input-height: 40px;
+
+  --transition-duration: 0.2s;
+}

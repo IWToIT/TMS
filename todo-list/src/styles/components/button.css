@@ -1,0 +1,26 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  height: var(--input-height);
+  padding: 10px 30px;
+  color: var(--color-grey-2);
+  background-color: var(--color-yellow);
+  border: var(--border);
+  border-radius: var(--border-radius);
+
+  &:hover {
+    color: var(--color-grey-3);
+    background-color: transparent;
+  }
+
+  &:active {
+    scale: 1.05;
+  }
+}
+
+.button__delete-all {
+  &:not(.is-visible) {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
