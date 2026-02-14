@@ -16,6 +16,10 @@
     background-color: var(--color-grey-4)
   }
 
+  &:has(:checked) {
+    background-color: var(--color-yellow);
+  }
+
   &.is-disappearing {
     opacity: 0;
     translate: 0 -75%;
