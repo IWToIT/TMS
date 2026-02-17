@@ -1,0 +1,23 @@
+.container__delete-button {
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  margin-left: auto;
+  padding: 0;
+  background-color: var(--color-yellow);
+  border: var(--border);
+  border-radius: var(--border-radius);
+
+  &:hover {
+    color: var(--color-grey-3);
+    background-color: transparent;
+  }
+
+  &:active {
+    scale: 1.05;
+  }
+
+  * {
+    pointer-events: none;
+  }
+}
